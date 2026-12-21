@@ -37,6 +37,20 @@ for (const engine of selected) {
     await expect(page.locator('.transcript button')).toHaveCount(43)
     await expect(page.locator('.chapters button')).toHaveCount(13)
     await expect(page.locator('.caption-downloads a[download]')).toHaveCount(6)
+    if (engine === selected[0]) {
+      const links = await page
+        .locator('a[download]')
+        .evaluateAll((items) => items.map((a) => ({ url: a.href, name: a.download })))
+      assert.equal(links.length, 7)
+      for (const { url, name } of links) {
+        assert.equal(new URL(url).origin, new URL(base).origin)
+        assert.match(name, /^PawPick-1080p60\.(mp4|(en|pt-BR|ms)\.(vtt|srt))$/)
+        const head = await page.request.head(url)
+        assert.equal(head.status(), 200)
+        assert.equal(head.headers()['content-disposition'], 'inline; filename="' + name + '"')
+      }
+      console.log('PASS the MP4 and all six subtitle downloads use the approved file names')
+    }
     await expect(video).toHaveAttribute('playsinline', '')
     await expect(video).toHaveAttribute('preload', 'none')
     await fits()

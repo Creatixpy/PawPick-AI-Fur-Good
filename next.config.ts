@@ -1,4 +1,9 @@
 import type { NextConfig } from 'next'
+
+// Some CDNs use the short URL basename in Content-Disposition, overriding
+// the download attribute. Keep one stem so local players can find each sidecar.
+const filmSuffixes = ['mp4', ...['en', 'pt-BR', 'ms'].flatMap((lang) => [lang + '.srt', lang + '.vtt'])]
+
 const config: NextConfig = {
   devIndicators: false,
   poweredByHeader: false,
@@ -9,6 +14,12 @@ const config: NextConfig = {
   },
   async headers() {
     return [
+      ...filmSuffixes.map((suffix) => ({
+        source: '/tour/' + (suffix === 'mp4' ? 'PawPick.mp4' : suffix),
+        headers: [
+          { key: 'Content-Disposition', value: 'inline; filename="PawPick-1080p60.' + suffix + '"' },
+        ],
+      })),
       {
         source: '/:path*',
         headers: [

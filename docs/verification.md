@@ -17,7 +17,9 @@ These are checks of the [public application](https://pawpick.qzz.io) and its sou
 
 The first mobile WebKit run exposed a caption-selection problem while the browser registered embedded tracks. The release now preserves the choice during metadata loading. The cross-engine check and the two viewport regressions passed with that fix. No transcoding was needed.
 
-A full-duration Chrome play at normal speed reached all 13 chapters and 43 English cues, with decoded audio in every cue. An isolated run reported no stalls or dropped frames across 10,320 frames. During parallel tests Chrome dropped 31 frames. The in-browser audio check detects signal activity. It cannot evaluate pronunciation or prove semantic alignment. The [media test](../tests/media.mjs) separately checks the exact approved bytes and timings.
+The final full-duration Chrome play at normal speed reached all 13 chapters and 43 English cues, with decoded audio in every cue. The browser reported no stalls and seven dropped frames out of 10,320. Earlier runs dropped zero, four and 31 frames under different loads. The in-browser audio check detects signal activity. It cannot evaluate pronunciation or prove semantic alignment. The [media test](../tests/media.mjs) separately checks the exact approved bytes and timings.
+
+The hosting service originally supplied short file names that overrode the names on the download buttons. The release sets a shared `PawPick-1080p60` stem in each inline response. All seven downloads in the emulated mobile Chrome browser matched the approved names and bytes. Embedded playback and byte ranges still worked. A separate WebKit check caught low contrast as the role dialog faded in. It now opens at full opacity and keeps its small vertical movement unless reduced motion is requested.
 
 ## Implementation and backend
 
