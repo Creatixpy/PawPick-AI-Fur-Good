@@ -1,0 +1,169 @@
+.walkthrough {
+  max-width: 1220px;
+  padding-block: 36px 56px;
+}
+.walkthrough .page-heading {
+  margin-bottom: 26px;
+}
+.watch {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  align-items: start;
+  gap: 36px;
+}
+.watch video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  height: auto;
+  background: var(--pine);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.watch video::cue {
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #0a241eee;
+}
+.tour-info,
+.watch summary,
+.caption-downloads > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 14px 0;
+  font-size: 15px;
+}
+.tour-info > span {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.tour-info label,
+.tour-info .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+}
+.tour-info select {
+  background: var(--surface);
+  border: 1px solid #899b8f;
+  border-radius: 9px;
+  padding: 6px 9px;
+  font-size: 16px;
+  min-height: 42px;
+  max-width: 100%;
+}
+.watch details {
+  border-top: 1px solid var(--line);
+}
+.watch summary {
+  font-size: 17px;
+  font-weight: 680;
+  cursor: pointer;
+  min-height: 52px;
+}
+.watch summary::-webkit-details-marker {
+  display: none;
+}
+.watch details[open] summary svg {
+  transform: rotate(180deg);
+}
+.caption-downloads > div {
+  justify-content: start;
+  padding: 0;
+}
+.caption-downloads span {
+  margin-right: auto;
+}
+.caption-downloads a {
+  padding: 10px 4px;
+}
+.chapters h2 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+.chapters button,
+.transcript button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 45px;
+  font-weight: 640;
+  font-size: 15px;
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.transcript button {
+  align-items: baseline;
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 480;
+}
+.transcript button:last-child {
+  border: none;
+}
+.chapters button span,
+.transcript button span {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  font-weight: 580;
+}
+.chapters button[aria-current],
+.transcript button[aria-current] {
+  border-radius: 10px;
+  border-color: transparent;
+  color: var(--pine);
+  background: var(--sage);
+  font-weight: 730;
+}
+.watch button:hover {
+  border-radius: 10px;
+  background: var(--wheat);
+}
+.chapters button svg {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+@media (max-width: 1040px) {
+  .watch {
+    gap: 18px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .watch video {
+    border-radius: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .walkthrough {
+    padding-block: 24px 40px;
+  }
+  .walkthrough .page-heading {
+    margin-bottom: 18px;
+    gap: 14px;
+  }
+  .tour-info {
+    font-size: 14px;
+    gap: 4px 8px;
+    padding-block: 10px;
+  }
+  .tour-info label {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .walkthrough .page-heading .btn {
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .transcript button,
+  .chapters button {
+    padding-inline: 8px;
+  }
+}

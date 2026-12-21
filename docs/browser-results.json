@@ -1,0 +1,123 @@
+{
+  "source": "https://pawpick.qzz.io/",
+  "date": "2026-12-21",
+  "description": "Signed-out lab checks from one environment. No real-user telemetry. Raw reports are excluded.",
+  "lighthouse": "13.9.1",
+  "browser": "Chrome 159",
+  "runs": {
+    "mobile": [
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 1380,
+        "cls": 0,
+        "tbt_ms": 123.5
+      },
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 1352.542,
+        "cls": 0,
+        "tbt_ms": 115.5
+      },
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 1282.622,
+        "cls": 0,
+        "tbt_ms": 100.5
+      }
+    ],
+    "desktop": [
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 305.972,
+        "cls": 0,
+        "tbt_ms": 2
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 326.464,
+        "cls": 0,
+        "tbt_ms": 1.0
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "lcp_ms": 305.601,
+        "cls": 0,
+        "tbt_ms": 1.5
+      }
+    ]
+  },
+  "browserChecks": [
+    {
+      "viewport": 1440,
+      "bodyBytes": 374065,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 1420,
+      "cls": 0,
+      "cspViolations": 0
+    },
+    {
+      "viewport": 390,
+      "bodyBytes": 404863,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 564,
+      "cls": 0,
+      "cspViolations": 0
+    },
+    {
+      "viewport": 1440,
+      "bodyBytes": 374083,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 840,
+      "cls": 0,
+      "cspViolations": 0
+    },
+    {
+      "viewport": 390,
+      "bodyBytes": 404866,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 604,
+      "cls": 0,
+      "cspViolations": 0
+    },
+    {
+      "viewport": 1440,
+      "bodyBytes": 374097,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 668,
+      "cls": 0,
+      "cspViolations": 0
+    },
+    {
+      "viewport": 390,
+      "bodyBytes": 404851,
+      "jsEncoded": 171072,
+      "jsRequests": 12,
+      "models": 0,
+      "lcpMs": 632,
+      "cls": 0,
+      "cspViolations": 0
+    }
+  ]
+}

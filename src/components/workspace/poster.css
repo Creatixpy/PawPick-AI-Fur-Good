@@ -1,0 +1,44 @@
+.cover-action .row {
+  gap: 4px 18px;
+}
+.cover-action .text-action {
+  font-size: 14px;
+  font-weight: 680;
+  min-height: 34px;
+}
+.campaign-poster {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 45%) 1fr;
+  align-items: center;
+  padding: 18px;
+  border-radius: 18px;
+  background: #f1f1e7;
+}
+.campaign-poster img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0a33181f;
+}
+.campaign-poster small {
+  display: block;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.modal .campaign-poster p {
+  font-size: 15px;
+  margin: 13px 0;
+}
+@media (max-width: 600px) {
+  .campaign-poster {
+    gap: 18px;
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    justify-items: center;
+    padding: 15px;
+  }
+  .campaign-poster img {
+    max-width: 220px;
+  }
+}

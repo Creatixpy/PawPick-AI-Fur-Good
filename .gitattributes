@@ -1,0 +1,5 @@
+# Keep the master's subtitle files byte-for-byte across checkouts.
+public/tour/*.vtt -text whitespace=-blank-at-eof
+public/tour/*.srt -text whitespace=-blank-at-eof
+*.mp4 binary
+*.onnx binary

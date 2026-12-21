@@ -1,0 +1,7 @@
+allowBuilds:
+  sharp: true
+  esbuild: true
+  supabase: true
+  onnxruntime-node: false
+  unrs-resolver: false
+  protobufjs: false
